@@ -1,0 +1,9 @@
+q C full(support,tight) rank1(support,tight):number 16 4 (18, False) {(16, False): 16, (2, True): 1}
+q C full(support,tight) rank1(support,tight):number 27 3 (29, True) {(27, False): 27, (3, True): 1}
+q k joint sequential shorter-layout tests
+2 2 3 3 4
+2 3 5 5 14
+3 2 4 4 5
+3 3 5 5 43
+4 2 4 4 6
+4 3 6 6 253

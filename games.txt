@@ -1,0 +1,39 @@
+k n tested 1 2 1
+k advance sequential 1 (2, (1, 1)) (2, (1, 1))
+k n tested 2 3 1
+k advance sequential 2 (3, (1, 2, 3)) (3, (1, 2, 3))
+k n tested 3 4 1
+k n tested 3 5 2
+k advance sequential 3 (5, (1, 2, 4, 3, 4)) (5, (1, 2, 4, 3, 4))
+k n tested 4 5 1
+k n tested 4 6 4
+k advance sequential 4 (6, (1, 2, 4, 8, 3, 12)) (6, (1, 2, 4, 8, 3, 12))
+k n tested 5 6 1
+k n tested 5 7 7
+k n tested 5 8 20
+k advance sequential 5 (8, (1, 2, 4, 8, 16, 3, 12, 16)) (8, (1, 2, 4, 8, 16, 3, 12, 16))
+k n tested 6 7 1
+k n tested 6 8 9
+k n tested 6 9 45
+k advance sequential 6 (9, (1, 2, 4, 8, 16, 32, 3, 12, 48)) (9, (1, 2, 4, 8, 16, 32, 3, 12, 48))
+k n tested 7 8 1
+k n tested 7 9 11
+k n tested 7 10 136
+k n tested 7 11 1056
+k advance sequential 7 (11, (1, 2, 4, 8, 16, 32, 64, 3, 12, 48, 64)) (11, (1, 2, 4, 8, 16, 32, 64, 3, 12, 48, 64))
+k n tested 8 9 1
+k n tested 8 10 13
+k n tested 8 11 199
+k n tested 8 12 2707
+k advance sequential 8 (12, (1, 2, 4, 8, 16, 32, 64, 128, 3, 12, 48, 192)) (12, (1, 2, 4, 8, 16, 32, 64, 128, 3, 12, 48, 192))
+k path optimum 2 (3,) (5, (1, 2, 3, 1, 2))
+k path optimum 2 (1, 2) (5, (1, 2, 3, 1, 2))
+k path optimum 2 (2, 1) (5, (1, 2, 3, 1, 2))
+k path optimum 2 (1, 1, 1) (5, (1, 2, 3, 1, 2))
+k branching 1 then online pair or capped pair 2 (5, (1, 2, 3, 1, 2))
+k path optimum 3 (3,) (6, (1, 2, 4, 3, 5, 6))
+k path optimum 3 (1, 2) (7, (1, 2, 4, 7, 1, 2, 4))
+k path optimum 3 (2, 1) (7, (1, 2, 4, 7, 1, 2, 4))
+k path optimum 3 (1, 1, 1) (7, (1, 2, 4, 7, 1, 2, 4))
+k branching 1 then online pair or capped pair 3 (7, (1, 2, 4, 7, 3, 5, 6))
+shortest tie verified

@@ -1,0 +1,3 @@
+'Converse.projected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Converse.separates' does not depend on any axioms
+'Converse.reserve' depends on axioms: [propext, Classical.choice, Quot.sound]
